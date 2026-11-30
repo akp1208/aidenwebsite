@@ -8,27 +8,13 @@ body {
   margin: 0;
   padding: 0;
   font-family: 'Courier New';
+  animation: fadeAnimation 0.5s ease forwards;
 }
 @keyframes fadeAnimation {
   0% { opacity: 0; }
   100% { opacity: 1; }
 }
 
-.element {
-  animation-name: fadeAnimation;
-  animation-duration: 2s;
-  animation-direction: normal;
-  animation-fill-mode: both;
-}
-
-.element {
-  animation-name: fadeAnimation;
-  animation-duration: 2s;
-  animation-timing-function: ease;
-  animation-iteration-count: infinite;
-  animation-direction: normal;
-  animation-fill-mode: both;
-}
 #BGVideo {
   position: fixed;
   right: 0;
@@ -213,7 +199,6 @@ body {
   background: black;
 }
 
-/* Tablets and phones */
 @media (max-width: 1000px) {
   #BGVideo {
     z-index: -1;
