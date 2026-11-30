@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New';
+  animation: fadeAnimation 1.5s ease forwards;
+}
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+#BGVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+nav {
+  position: fixed;
+  inset: 0;
+  height: 100px;
+  width: 90%;
+  top: -85%;
+  margin:auto;
+}
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000001d8;
+  backdrop-filter: blur(100px);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  border-color: white;
+  
+}
+ul li {
+  float: left;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 30px 25px;
+  text-decoration: none;
+  margin: 5px;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 30px 25px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+li a:hover {
+  color: black;
+  background-color: white;
+  border: 1px solid white;
+  transform: scale(1.1);
+}
+section0 {
+  display: flex;
+justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 1645px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: -65%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  z-index: 999;
+}
+section1 {
+  display: flex;
+  height: 800px;
+  width: 1675px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 10%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: white;
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+}
+section2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 700px;
+  width: 810px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 17%;
+  left: -44.5%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+}
+section3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 700px;
+  width: 810px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 17%;
+  right: -44.5%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+}
+h1{
+    color: white;
+    top: 10%;
+}
+h2{
+    color: white;
+    top: 10%;
+}
+h3
+{
+    color: white;
+    top: 10%;
+}
+
+@media (max-width: 1700px) {
+  #BGVideo {
+    z-index: -1;
+  }
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 12px;
+  }
+  nav, section0 {
+    grid-column: 1 / -1;
+  }
+  nav {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+  ul {
+    flex-wrap: wrap;
+  }
+  ul li a {
+    padding: 15px;
+    font-size: 14px;
+  }
+  section0, section2, section3 {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+  section2, section3 {
+    min-height: 50vh;
+  }
+  section1 {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  section2, section3 {
+    min-height: 150px;
+  }
+}
+</style>  
+<title>✧ | Skills</title>
+</head>
+<body>
+<main>
+<video autoplay muted loop id="BGVideo">
+<source src="videobg.mp4" type="video/mp4">
+</video>    
+<nav>
+<ul>
+<li><a href="index.html">Main Menu</a></li>
+<li><a href="Details.html">About Me</a></li>
+<li><a href="Skills.html">Skills</a></li>
+<li><a href="Portfolio.html">Portfolio</a></li>
+<li><a href="Contacts.html">Contacts</a></li>
+</ul>
+</nav>
+<section0><h1>Skills</h1></section0>
+<section1></section1>
+<section2><h2>
+  <li>Teamwork</li>
+  <li>Adaptability</li>
+  <li>Problem Solving</li>
+  <li>Creativity</li>
+  <li>Analytical Skills</li>
+</h2></section2>
+<section3><h3>
+  <li>Basic Coding Skills in Java</li>
+  <li>Basic Coding Skills in C++</li>
+  <li>Basic Coding Skills in HTML</li>
+  <li>Basic SQL Skills</li>
+  <li>Visual Designer</li>
+</h3></section3>
+</main>
+</body>
+</html>

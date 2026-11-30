@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New';
+  animation: fadeAnimation 1.5s ease forwards;
+}
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+#BGVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+nav {
+  position: fixed;
+  inset: 0;
+  height: 100px;
+  width: 90%;
+  top: -85%;
+  margin:auto;
+}
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000001d8;
+  backdrop-filter: blur(100px);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  border-color: white;
+  
+}
+ul li {
+  float: left;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 30px 25px;
+  text-decoration: none;
+  margin: 5px;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 30px 25px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+li a:hover {
+  color: black;
+  background-color: white;
+  border: 1px solid white;
+  transform: scale(1.1);
+}
+section00 {
+  display: block;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 1860px;
+  height: 975px;
+  transform: translateZ(0);
+  translate: -50% -50%;
+  transform-origin: center center;
+  scale: min(
+    tan(atan2(100vw, 1860px)),
+    tan(atan2(100vh, 975px))
+  );
+}
+section0 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 1645px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: -65%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  z-index: 999;
+}
+section1 {
+  display: flex;
+  height: 800px;
+  width: 1675px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 10%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: white;
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+}
+section2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 700px;
+  width: 1210px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 17%;
+  left: -23%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+}
+section3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 180px;
+  width: 410px;
+  background-color: rgba(0, 0, 0, 0.925);
+  position: fixed;
+  inset: 0;
+  top: 71%;
+  left: 66%;
+  margin:auto;
+  backdrop-filter: blur(100px);
+  border-color: rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  z-index: 999;
+}
+h1{
+    color: white;
+    top: 10%;
+}
+img {
+  border-radius: 50%;
+  z-index: 999;
+  position: absolute;
+  left: 71.5%;
+  bottom: 25.2%;
+  border-radius: 12px;
+  padding: 5px;
+  border-style: dotted;
+  border-color: rgba(255, 255, 255, 0.13);
+  width: 410px;
+  height: 500px;
+}
+
+p1 {
+    color: white;
+    font-size: 40px;
+    font-family: 'Courier New';
+    text-align: center;
+}  
+p2 {
+    color: white;
+    font-family: 'Courier New';
+    text-align: center;
+}  
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+/* Tablets and phones */
+@media (max-width: 1000px) {
+  #BGVideo {
+    z-index: -1;
+  }
+  html, body {
+    overflow: auto;
+  }
+  section00 {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    padding: 10px;
+    scale: none;
+    translate: none;
+    transform: none;
+  }
+  nav {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 10px 0;
+  }
+  ul {
+    flex-wrap: wrap;
+  }
+  ul li a {
+    padding: 15px;
+    font-size: 14px;
+  }
+  section0, section2, section3 {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 10px 0;
+  }
+  section1 {
+    display: none;
+  }
+  p1 {
+    font-size: 18px;
+  }
+  section2 {
+    padding: 15px;
+  }
+  img {
+    position: static;
+    display: block;
+    width: min(410px, 90%);
+    height: 500px;
+    object-fit: cover;
+    margin: 0 auto 10px auto;
+  }
+}
+</style>  
+<title>✧ | About Me</title>
+</head>
+<body>
+<main>
+<video autoplay muted loop id="BGVideo">
+<source src="videobg.mp4" type="video/mp4">
+</video>  
+<section00>
+<nav>
+<ul>
+<li><a href="index.html">Main Menu</a></li>
+<li><a href="Details.html">About Me</a></li>
+<li><a href="Skills.html">Skills</a></li>
+<li><a href="Portfolio.html">Portfolio</a></li>
+<li><a href="Contacts.html">Contacts</a></li>
+</ul>
+</nav>
+<section0>
+  <h1>ABOUT AIDEN</h1>
+</section0>
+<section1></section1>
+<section2>
+  <p1>Hi! Iam Aiden Kristoffer C. Plata! You can call me by my first name.
+    <br>I am 18 years old and I currently enrolled for college in CIIT College of Innovation and Integrated Technology.</br>
+    <br>But before coming to CIIT, I was a student at Nazarene Catholic School or NCS and Saint Rita College Manila for both Elementary and Junior High School.</br>
+    <br>After that, I was a STEM Student at FEU High School.</br>
+  </p1>
+</section2>
+<img src="MainIcon.jpg" alt="AidenAiden" width="450" height="650">
+<section3>
+  <p2>Likes: 
+    <li>Shin Megami Tensei</li>
+    <li>Zenless Zone Zero</li>
+    <li>Shoegaze</li>
+    <li>Midwest Emo</li>
+    <li>Cooking</li>
+    <li>Journaling</li>
+  </p2>
+</section3>
+</section00>
+</main>
+</body>
+</html>
